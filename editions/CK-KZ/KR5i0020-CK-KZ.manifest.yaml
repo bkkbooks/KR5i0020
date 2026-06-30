@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0020/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0020/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 玉皇心印經
+  date: '2015-08-29 17:49:08.942819'
+  source:
+    repository: kanripo
+    path: KR5i0020
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0020_001-CK-KZ.yaml, hash: 'sha256:8cb72f96cdb51794158c0d4187a0bdab61ab764deda5621bbf7a89d120d35655'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0020_001-CK-KZ.markers.yaml, hash: 'sha256:6bc3ad2c8af0a16199f83b8ce602ac14bc4204ccf6fcc07f3f1b58a861bf0fe5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0020_01p025a
+    span:
+    - body
+    - 0
+    - 2454
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:fc48830f6297458f81a1888725dedc69532cb1f2283b589dd301fe3ec531aa2c
